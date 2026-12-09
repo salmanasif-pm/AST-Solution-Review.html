@@ -190,12 +190,13 @@ nav{position:sticky;top:0;z-index:4;background:#fff;border-bottom:1px solid var(
 <main class="wrap">
 <section id="delivery">
 <p class="eyebrow">Delivery plan</p><h2>Start with one traceable kit workflow</h2>
-<p class="intro">The full plan is 14–16 working weeks from the agreed kickoff. It includes the proposed first delivery in weeks 6–8 and the final two weeks for AST acceptance, cutover, and handover.</p>
+<p class="intro">The proposed full plan is 14–16 working weeks from the agreed kickoff, including Phase 1 in weeks 6–8 and the final two weeks for AST acceptance, cutover, and handover. All milestone weeks are counted from that same kickoff.</p>
 <div class="grid three">
 <article class="card milestone"><span class="mini">Milestone 1 · Proposed</span><div class="weeks">Weeks 6–8</div><h3>First kit workflow</h3><p>Using sample data, trace one kit from supplier receipt and inspection through production handoff and device assignment on the selected hosting option.</p></article>
 <article class="card milestone"><span class="mini">Milestone 2</span><div class="weeks">Weeks 12–14</div><h3>Ready for final acceptance</h3><p>Verify the remaining inventory and traceability workflows. Complete the release rehearsal, data reconciliation preparation, and acceptance evidence.</p></article>
 <article class="card milestone"><span class="mini">Milestone 3</span><div class="weeks">Weeks 14–16</div><h3>Handover complete</h3><p>Run final user acceptance, reconcile opening stock, and complete approved cutover, first-live checks, training, and operating handover.</p></article>
 </div>
+<div class="callout"><h3>Phase 1 planning assumptions</h3><p>The estimate assumes a sample-data pilot for one approved kit configuration, with on-hand and in-production reporting from ERPNext. It covers one hosting option and uses AST’s local-server direction as the planning default, subject to readiness. Confirm the exact kit, waste approval roles, report fields and operating owner during discovery.</p><p>A live Phase 1, additional reporting sources or material hosting changes are assessed against the agreed scope.</p></div>
 <div class="callout"><h3>Phase 1 acceptance</h3><p>Reconcile the selected receipt and kit quantities, trace the device to the supplier batch and back, and show one Inventory Manager posting in the stock ledger with no additional deduction on assignment. AST confirms whether Phase 1 is a sample-data pilot or a live release.</p><p><strong>Illustrative acceptance test.</strong> Receive 500 bolts, use 40 in ten kits and write off two with approval. Confirm 458 remain available, a technician cannot post the handoff, the manager posts it once, and assigning the device leaves stock unchanged.</p></div>
 </section>
 <section id="architecture">
@@ -240,6 +241,7 @@ nav{position:sticky;top:0;z-index:4;background:#fff;border-bottom:1px solid var(
 </dl>
 <div class="sources"><a href="https://www.iso.org/standard/59752.html">ISO 13485</a><a href="https://www.fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr">FDA QMSR</a><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software">FDA software assurance guidance</a><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0745">EU MDR</a></div>
 </article>
+<aside class="callout"><h3>Regulatory scope in the estimate</h3><p>The estimate includes role-based workflow approvals, attributable audit history, authorized record exports and risk-based validation evidence for the agreed inventory workflows. AST Quality and Regulatory Affairs determines which records and approvals are regulated and approves intended-use validation before production use.</p><p>If AST requires a dedicated 21 CFR Part 11 electronic-signature workflow or additional regulated-record controls beyond this scope, we’ll agree the affected records and assess the delivery impact through change control.</p></aside>
 <aside class="callout"><h3>Security documentation</h3><p>Security controls and certificates are a separate review item. Confirm ownership of identity, monitoring, patching, incident response, backups and recovery before go-live.</p></aside>
 </section>
 <section id="decisions">
